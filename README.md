@@ -1,7 +1,6 @@
 # PDE4D isoform model of cAMP signalling in SH-SY5Y cells
 
-Code for: Skorupska, I., et al. *[title]*. [journal], [year]. DOI: [DOI placeholder]
-
+Code for: Skorupska, I., et al....
 An ordinary differential equation model of cAMP, PKA, ERK and CREB signalling in which the nine PDE4D isoforms and their inhibition by Gebr-32a are represented individually.
 
 ## Files
@@ -62,4 +61,3 @@ Everything is written to a `results` folder:
 
 ## Contact
 
-[name, email]
